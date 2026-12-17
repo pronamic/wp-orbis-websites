@@ -2,7 +2,7 @@
 /*
 Plugin Name: Orbis Websites
 Plugin URI: https://www.pronamic.eu/plugins/orbis-websites/
-Description: The Orbis Websites plugin extends your Orbis environment with the option to manage websites.
+Description: Deprecated and no longer maintained. Use the Orbis WordPress Installations plugin.
 
 Version: 1.0.0
 Requires at least: 3.5

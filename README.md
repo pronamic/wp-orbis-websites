@@ -1,5 +1,11 @@
 # Orbis Websites
 
+> [!WARNING]
+> **This plugin is deprecated and no longer maintained.**
+> Use the [Orbis WordPress Installations](https://github.com/pronamic/wp-orbis-wordpress-installations) plugin, which can migrate the websites. See [DEPRECATED.md](DEPRECATED.md) for details.
+
+The Orbis Websites plugin registered the website (`orbis_website`) post type in Orbis, with the URL, host, paths, WP-CLI availability, Git URL, InfiniteWP ID, keychains and monitor of a website.
+
 ## Queries
 
 ```
